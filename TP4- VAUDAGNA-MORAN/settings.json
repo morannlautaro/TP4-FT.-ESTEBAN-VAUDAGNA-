@@ -1,0 +1,6 @@
+{
+    // ...existing code...
+    "editor.quickSuggestionsDelay": 50,
+    "editor.inlineSuggest.enabled": true
+    // ...existing code...
+}
